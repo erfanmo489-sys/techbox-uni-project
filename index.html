@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تک‌باکس | اخبار تکنولوژی و فروشگاه لوازم الکترونیکی</title>
+<link rel="icon" href="assets/images/techbox-favicon.png">
+
+<!-- Bootstrap 5 -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css">
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Estedad:wght@400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== ناوبار ===== -->
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#top">
+      <img src="assets/images/techbox-logo.png" alt="لوگوی تک‌باکس">
+      تک‌باکس
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-label="باز کردن منو">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav mx-auto mb-3 mb-lg-0 gap-lg-2">
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#top">خانه</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#news-section">اخبار</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#products-section">فروشگاه</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#about">درباره ما</a></li>
+      </ul>
+
+      <div class="d-flex align-items-center gap-3">
+        <div class="search-wrapper">
+          <div class="search-input-group">
+            <i class="bi bi-search"></i>
+            <input type="text" id="navSearchInput" placeholder="جستجوی خبر یا محصول…" autocomplete="off">
+          </div>
+          <div class="search-results" id="searchResults" hidden></div>
+        </div>
+        <button class="btn cart-btn p-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-label="سبد خرید">
+          <i class="bi bi-cart3 fs-5"></i>
+          <span class="cart-badge d-none" id="cartBadge">0</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== هیرو + اسلایدر ===== -->
+<header class="hero" id="top">
+  <div class="container text-center">
+    <p class="hero-eyebrow"><i class="bi bi-box-seam"></i> فروشگاه و مجله‌ی تکنولوژی</p>
+    <h1>هر چیزی که برای دنیای دیجیتال لازم داری</h1>
+    <p class="hero-lead">تازه‌ترین اخبار تکنولوژی را دنبال کنید و لوازم الکترونیکی اصل را با گارانتی مستقیم از تک‌باکس تهیه کنید.</p>
+
+    <div class="mt-5">
+      <!-- <span class="corner corner-tl" aria-hidden="true"></span>
+      <span class="corner corner-tr" aria-hidden="true"></span>
+      <span class="corner corner-bl" aria-hidden="true"></span>
+      <span class="corner corner-br" aria-hidden="true"></span> -->
+
+      <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="اسلاید ۱"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="اسلاید ۲"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="اسلاید ۳"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3" aria-label="اسلاید ۴"></button>
+        </div>
+
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="hero-slide slide-news">
+              <div class="slide-row justify-content-center">
+                <div class="slide-text light-bg-text">
+                  <span class="slide-kicker "><i class="bi bi-newspaper"></i> معرفی</span>
+                  <h2>به سایت تک باکس خوش آمدید</h2>
+                  <p>در اینجا میتوانید از تازه ترین اخبار تکنولوژی باخبر شوید به هم جنین محصولات الکترونیکی مد نظر خود را تهیه کنید</p>
+                  <a href="#news-section" class="btn btn-brand-outline border-dark text-dark">مطالعه اخبار <i class="bi bi-arrow-left"></i></a>
+                </div>
+                <img class="slide-pic opacity-75" src="./assets/images/create an image with2.png" alt=""></i>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="hero-slide slide-product">
+              <div class="slide-row">
+                <div class="slide-text ">
+                  <span class="slide-kicker "><i class="bi bi-stars "></i> پرفروش‌ترین</span>
+                  <h2>گوشی هوشمند نوا X۱۲</h2>
+                  <p>دوربین سه‌گانه ۵۰ مگاپیکسلی، صفحه‌نمایش OLED و شارژ سریع ۶۵ واتی.</p>
+                  <a href="#products-section" class="btn btn-light fw-bold">مشاهده محصول</a>
+                </div>
+                 <img class="slide-pic opacity-75" src="./assets/images/huawei-nova12-series-1.jpg" alt="">
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="hero-slide slide-news">
+              <div class="slide-row">
+                <div class="slide-text">
+                  <span class="slide-kicker"><i class="bi bi-cpu"></i> فناوری</span>
+                  <h2>نسل جدید پردازنده‌های موبایل با معماری کم‌مصرف</h2>
+                  <p>کاهش تا ۳۰٪ مصرف انرژی و ارتقای محسوس عملکرد گرافیکی.</p>
+                  <a href="#news-section" class="btn btn-brand-outline border-light text-white">مطالعه اخبار <i class="bi bi-arrow-left"></i></a>
+                </div>
+                <img class="slide-pic opacity-75" src="./assets/images/best-smartphone-chipsets-2023.jpg" alt="">
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="hero-slide slide-product">
+              <div class="slide-row">
+                <div class="slide-text">
+                  <span class="slide-kicker"><i class="bi bi-controller"></i> پیشنهاد ویژه</span>
+                  <h2>کنسول بازی خانگی ۴K</h2>
+                  <p>اجرای روان بازی‌های نسل جدید با گرافیک ۴K HDR و 64 گیگابایت حافظه.</p>
+                  <a href="#products-section" class="btn btn-light fw-bold">مشاهده محصول</a>
+                </div>
+                 <img class="slide-pic opacity-75" src="./assets/images/game-consol-slider.jpg" alt="">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">قبلی</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">بعدی</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ===== اخبار تکنولوژی ===== -->
+<section class="section-pad" id="news-section">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">اخبار تکنولوژی</p>
+      <h2>تازه‌ترین رویدادهای دنیای فناوری</h2>
+      <p>خلاصه‌ای از مهم‌ترین خبرهای هفته در حوزه‌ی موبایل، پردازنده، هوش مصنوعی و بازی</p>
+    </div>
+    <div class="row g-4" id="newsGrid"></div>
+  </div>
+</section>
+
+<div class="section-divider" aria-hidden="true"><span class="line"></span><i class="bi bi-lightbulb"></i><span class="line"></span></div>
+
+<!-- ===== فروشگاه محصولات ===== -->
+<section class="section-pad" id="products-section">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">فروشگاه الکترونیک</p>
+      <h2>محصولات تک‌باکس</h2>
+      <p>محصولات اصل و گارانتی‌دار را بر اساس دسته‌بندی موردنظرتان پیدا کنید</p>
+    </div>
+
+    <ul class="nav" id="categoryFilters"></ul>
+
+    <div class="filters-meta">
+      <span id="resultsCount"></span>
+      <div class="sort-box">
+        <label for="sortSelect">مرتب‌سازی:</label>
+        <select id="sortSelect">
+          <option value="default">پیش‌فرض</option>
+          <option value="price-asc">ارزان‌ترین</option>
+          <option value="price-desc">گران‌ترین</option>
+          <option value="name">نام (الفبا)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="row g-4" id="productsGrid"></div>
+    <p class="empty-state" id="emptyState" hidden>موردی با این مشخصات پیدا نشد.</p>
+  </div>
+</section>
+
+<!-- ===== درباره ما ===== -->
+<section class="section-pad" id="about">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7">
+        <p class="eyebrow text-teal fw-bold">درباره تک‌باکس</p>
+        <h2 class="mb-3" style="color:var(--navy)">پروژه‌ای دانشگاه برای نمایش یک فروشگاه واقعی</h2>
+        <p class="text-muted">تک‌باکس یک پروژه‌ی نمایشی دانشجویی است که با HTML، Bootstrap و JavaScript خالص (بدون فریم‌ورک جاوااسکریپت) ساختار یک وب‌سایت خبری و فروشگاهی واقعی را پیاده‌سازی می‌کند.</p>
+        <ul class="about-list list-unstyled mt-4">
+          <li><i class="bi bi-search"></i> جستجوی زنده در نوبار، هم‌زمان بین اخبار و محصولات</li>
+          <li><i class="bi bi-grid"></i> دسته‌بندی مشخص محصولات با فیلتر و مرتب‌سازی</li>
+          <li><i class="bi bi-basket"></i> سبد خرید پایدار با LocalStorage و فرآیند تسویه‌حساب</li>
+        </ul>
+      </div>
+      <div class="col-lg-5">
+        <div class="about-visual"><i class="bi bi-box-seam"></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== خبرنامه ===== -->
+<section class="section-pad newsletter-section">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-6">
+        <h2 class="h3" style="color:var(--navy)">از موجودی و تخفیف‌ها باخبر شوید</h2>
+        <p class="text-muted mb-0">ایمیل خود را ثبت کنید تا از اخبار تازه و پیشنهادهای ویژه‌ی فروشگاه مطلع شوید.</p>
+      </div>
+      <div class="col-lg-6">
+        <form id="newsletterForm" class="d-flex newsletter-form">
+          <button type="submit" class="btn btn-brand">عضویت</button>
+          <input type="email" id="newsletterEmail" class="form-control" placeholder="آدرس ایمیل شما" required>
+          
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== فوتر ===== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="footer-brand">
+          <img src="assets/images/techbox-logo.png" alt="تک‌باکس">
+          تک‌باکس
+        </div>
+        <p class="small"> پروژه‌ی نمایشی سایت خبری و فروشگاهی دانشگاه — دانشکده ی فنی مهندسی استاد محمدامین ایراندوست </p>
+        <div class="social-icons mt-3">
+          <a href="#" aria-label="اینستاگرام"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="تلگرام"><i class="bi bi-telegram"></i></a>
+          <a href="#" aria-label="توییتر"><i class="bi bi-twitter-x"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h5>دسترسی سریع</h5>
+        <ul class="list-unstyled d-flex flex-column gap-2">
+          <li><a href="#top">خانه</a></li>
+          <li><a href="#news-section">اخبار</a></li>
+          <li><a href="#products-section">فروشگاه</a></li>
+          <li><a href="#about">درباره ما</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-3">
+        <h5>دسته‌بندی محصولات</h5>
+        <ul class="list-unstyled d-flex flex-column gap-2" id="footerCategories"></ul>
+      </div>
+      <div class="col-lg-3">
+        <h5>تماس با ما</h5>
+        <ul class="list-unstyled d-flex flex-column gap-2 small">
+          <li><i class="bi bi-geo-alt"></i> همدان دانشگاه آزاد اسلامی  </li>
+          <li><i class="bi bi-telephone"></i> ۰۸۱-۱۲۳۴۵۶۷۸</li>
+          <li><i class="bi bi-envelope"></i> er.mo.76.98@gmail.com</li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-bottom">© ۱۴۰۴ تک‌باکس — ساخته‌شده توسط عرفان مرادی</p>
+  </div>
+</footer>
+
+<!-- ===== سبد خرید (Offcanvas) ===== -->
+<div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="cartOffcanvasLabel"><i class="bi bi-cart3"></i> سبد خرید</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="بستن"></button>
+  </div>
+  <div class="offcanvas-body d-flex flex-column">
+    <div id="cartItems"></div>
+    <p class="text-center text-muted" id="cartEmptyMsg">سبد خرید شما خالی است.</p>
+    <div class="mt-auto pt-3 border-top">
+      <div class="cart-total-row"><span>جمع کل</span><span class="price" id="cartTotal">۰ تومان</span></div>
+      <button class="btn btn-brand w-100" id="checkoutBtn" disabled>ادامه فرآیند خرید</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== مودال نمای سریع محصول ===== -->
+<div class="modal fade" id="quickViewModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header border-0 pb-0">
+        <!-- <button id="modal-close-btn" type="button" class="btn-close" data-bs-dismiss="modal" aria-label="بستن"></button> -->
+      </div>
+      <div class="modal-body pt-0">
+        <div class="row g-4 align-items-center">
+          <div class="col-md-5">
+            <div class="qv-visual"><img class="pro-img-fit" id="qvIcon" src="" alt=""></div>
+          </div>
+          <div class="col-md-7">
+            <span class="badge-cat" id="qvCategory"></span>
+            <h3 class="mt-2" id="qvName"></h3>
+            <p class="qv-specs" id="qvSpecs"></p>
+            <p class="text-muted" id="qvDesc"></p>
+            <div class="price price-lg" id="qvPrice"></div>
+            <div class="qty-row">
+              <span>تعداد</span>
+              <div class="qty-control">
+                <button id="qvMinus" aria-label="کاهش تعداد"><i class="bi bi-dash"></i></button>
+                <span id="qvQty">1</span>
+                <button id="qvPlus" aria-label="افزایش تعداد"><i class="bi bi-plus"></i></button>
+              </div>
+            </div>
+            <button class="btn btn-brand w-100" id="qvAddToCart"><i class="bi bi-cart-plus"></i> افزودن به سبد خرید</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== مودال تسویه‌حساب ===== -->
+<div class="modal fade" id="checkoutModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header border-0">
+        <h5 class="modal-title">تکمیل سفارش</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="بستن"></button>
+      </div>
+      <div class="modal-body">
+        <div id="checkoutFormWrap">
+          <form id="checkoutForm" novalidate>
+            <div class="mb-3">
+              <label class="form-label" for="custName">نام و نام‌خانوادگی</label>
+              <input type="text" class="form-control" id="custName" required>
+              <div class="invalid-feedback" id="custNameFeedback"></div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label" for="custPhone">شماره موبایل</label>
+              <input type="text" class="form-control" id="custPhone" placeholder="09xxxxxxxxx" required>
+              <div class="invalid-feedback" id="custPhoneFeedback"></div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label" for="custAddress">آدرس</label>
+              <textarea class="form-control" id="custAddress" rows="3" required></textarea>
+              <div class="invalid-feedback" id="custAddressFeedback"></div>
+            </div>
+            <div class="checkout-total-row"><span>مبلغ قابل پرداخت</span><span class="price" id="checkoutTotal">۰ تومان</span></div>
+            <button type="submit" class="btn btn-brand w-100">ثبت نهایی سفارش</button>
+          </form>
+        </div>
+        <div id="checkoutSuccess" class="text-center py-3" hidden>
+          <i class="bi bi-check-circle success-icon d-block mb-3"></i>
+          <h4>سفارش شما ثبت شد!</h4>
+          <p class="text-muted">با تشکر از خرید شما از تک‌باکس. این پیام صرفاً برای نمایش عملکرد پروژه است.</p>
+          <button class="btn btn-brand" id="successCloseBtn">بازگشت به فروشگاه</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Toast افزودن به سبد ===== -->
+<div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index:1080">
+  <div class="toast align-items-center border-0" id="addToast" role="status" aria-live="polite" aria-atomic="true">
+    <div class="d-flex">
+      <div class="toast-body"><i class="bi bi-check-circle-fill text-teal"></i> محصول به سبد خرید اضافه شد.</div>
+      <button type="button" class="btn-close me-2 m-auto" data-bs-dismiss="toast" aria-label="بستن"></button>
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS (شامل Popper) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
